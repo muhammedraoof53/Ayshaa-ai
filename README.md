@@ -1,2 +1,2 @@
-# Ayshaa-ai
-Ayshaa AI web application
+# Ayshaa AI
+Voice enabled AI web assistant.

@@ -1,0 +1,13 @@
+body{
+background:#020617;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+#chat{
+height:300px;
+overflow:auto;
+border:1px solid #334155;
+margin:20px;
+padding:10px;
+}
